@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output is committed to repo for static deployment
+# dist/
+public/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
